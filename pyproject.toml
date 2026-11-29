@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markdown-ast-context-splitter"
+version = "0.1.0"
+description = "Heading-tree and fenced-code-aware hierarchical Markdown chunker with breadcrumb context prefix injection and min/max token windows"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+markdown-ast-context-splitter = "markdown_ast_context_splitter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["markdown_ast_context_splitter*"]
